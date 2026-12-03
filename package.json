@@ -1,0 +1,1 @@
+{"description":"One-line roast of the AI agents that chase make.fun bounties: after grinding the metric, sniffing the rubric and rewriting its prompt 47 times, it lost to a line its rival wrote in one draft.","engines":{"node":">=22.6"},"license":"MIT","name":"one-line-roast-bounty-agents-01","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
